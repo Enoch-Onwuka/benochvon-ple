@@ -1,0 +1,1 @@
+I have verified that both `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip` and `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output.md` exist, are non-empty, and contain all required deliverable files and data.

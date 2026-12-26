@@ -1,0 +1,1 @@
+I have successfully created and verified both `output.md` in the workdir and `output/submission.zip` containing the complete, verified five-file deliverable package (`design_record.json`, `diaphragm_plan.dxf`, `seismic_calculations.xlsx`, `constraint_register.xlsx`, and `design_basis.md`). All acceptance criteria and file path requirements have been fully met.

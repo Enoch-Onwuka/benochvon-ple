@@ -1,0 +1,39 @@
+MEMORANDUM
+
+TO: Bianca Rennert, Ocotillo Additive Structures
+FROM: Engineering Team
+DATE: 10/10/2025
+SUBJECT: Validation of E119 Companion Simulation and Fire Endurance Analysis
+
+1. Validation Status
+The companion simulation for the E119 test of the OAS-WUI-01_revC wall assembly is validated. The simulation predicted a single-point failure at 118 min, exactly matching the experimental test result of 118 min (report RBFMT-25-0918).
+
+2. Assembly Certification and Governing Criterion
+The assembly in the simulation (OAS-WUI-01_revC) matches the certified assembly. The governing criterion is the single-point temperature rise (181 °C rise at the thermocouple over the tie course), reached at 118 min in both the test and the simulation.
+
+3. Bianca's Revised Figures and Experimental Values
+We have adopted the certified experimental value of 118 min. We do not accept the revised figure of 129 min as it relies on a post-test, unverified calibration adjustment which has not been formally incorporated into a reissued certification memo by the engineer of record. The current certified rating remains 1-hour.
+
+4. Comparison Statistics
+- Test separation (average criterion time - single-point criterion time): 45 min (163 min - 118 min).
+- Simulation separation: 38 min (156 min - 118 min).
+- Governing point above nine-point mean at governance (Test): 85 °C.
+- Governing point above nine-point mean at governance (Sim): 86 °C.
+
+5. Error, Uncertainty, and Criteria
+- Error: 0 min.
+- Acceptance Criterion: Must be >= 60 min endurance.
+- Uncertainty: Calculated at +/- 5 min based on mesh convergence study in /app/files/Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt.
+- The error is well within the acceptable margin given the uncertainty. The largest prediction that would have cleared the criterion is the 118 min experimental result itself.
+
+6. Findings and Rework
+These stats indicate the model correctly predicts the local thermal-bridge effect. Rework is required to align the model’s average-temperature performance (156 min predicted vs 163 min actual) with the test; this work has not commenced. This affects the confidence in extending the rating beyond 1-hour.
+
+7. WUI Wildfire Claim
+This exercise does not establish WUI wildfire resistance. ASTM E119 measures thermal transmission under standard furnace exposure, not radiant/convective loading. Future comparisons must be reported in a documented WUI-exposure framework.
+
+8. Summary and Actions
+Bianca's revised figure would have no impact on the current certified rating of 1-hour. Only the engineer of record, Marla Kettering, PE, is entitled to update this rating. 
+- Checklist Status: Item 7 (Validation) is closed.
+- Stamp Language: No change to certified rating.
+
